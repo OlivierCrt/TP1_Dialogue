@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- fichier grammaire_horaire.grxml -->
+
+<grammar version="1.0" root="Horaire" xml:lang="fr">
+
+<meta name="description" content="grammaire des horaires"/>
+<meta name="author" content="Isabelle Ferrane"/>
+<meta name="copyright" content="M2 Pro Dialogue"/>
+
+    <!-- règle principale -->
+    <rule id="Horaire" scope="public">
+        <one-of>
+            <item> <ruleref uri="#Heure_exacte"/> </item>
+            <item> <ruleref uri="#Heure_moins"/> </item>
+        </one-of>
+        <tag>
+            out.heure = rules.latest().heure;
+            out.minute = rules.latest().minute;
+            out.total_minutes = (out.heure * 60) + out.minute;
+            out.text = rules.latest().text;
+        </tag>
+    </rule>
+
+                <tag> out.heure = 12; out.text = "midi"; </tag>
+            </item>
+            <item>
+                <ruleref uri="grammaire_nombre_v3.grxml#nombre"/>
+                <tag> out.heure = rules.nombre.nb;
+                    out.text = rules.nombre.text; </tag>
+            </item>
+        </one-of>
+    </rule>
+
+    <!-- définition des minutes -->
+    <rule id="Nombre_minute">
+        <one-of>
+            <item> quart 
+                <tag> out.minute = 15; out.text = "quart"; </tag>
+            </item>
+            <item> demi 
+                <tag> out.minute = 30; out.text = "demi"; </tag>
+            </item>
+            <item>
+                <ruleref uri="grammaire_nombre_v3.grxml#nombre"/>
+                <tag> out.minute = rules.nombre.nb;
+                    out.text = rules.nombre.text; </tag>
+            </item>
+        </one-of>
+    </rule>
+
+</grammar>

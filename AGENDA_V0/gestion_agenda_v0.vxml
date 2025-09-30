@@ -17,10 +17,24 @@
 <link event="help">
 <grammar src="grammaire_aide.grxml" type="application/srgs+xml" />
 </link>
+<link event="exit">
+   <grammar src="grammaire_exit.grxml" type="application/srgs+xml" />
+</link>
 
+
+<catch event="exit">
+   <prompt> Merci d avoir utilise le service de gestion d agenda. A bientot ! </prompt>
+   <exit/>
+</catch>
 <!-- dialogue de demande d'information -->
 
 <form id="agenda">
+
+
+
+
+
+
 
 <!-- initialisation des variables internes au formulaire -->
 <var name="reponse" />
@@ -127,21 +141,7 @@
    <noinput> Je n'ai pas entendu. Pouvez-vous preciser la date de votre reservation ? </noinput>
    <nomatch> Je n'ai pas compris la date. Pouvez-vous repeter ? </nomatch>
    <filled>
-       Vous avez choisi le <value expr="date_resa.text" />.
-
-
-       <script>
-          date_choisie = new Date(
-              date_resa.nb_annee == 0 ? now.getFullYear() : date_resa.nb_annee,
-              date_resa.num_mois,
-              date_resa.nb_jour
-          );
-       </script>
-
-       
-       <if cond="mode_trace=='True'">
-          TRACE Date choisie : <value expr="date_choisie.toString()" />
-       </if>
+       Vous avez choisi le <value expr="date_resa.text" />  
    </filled>
 </field>
 

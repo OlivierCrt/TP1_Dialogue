@@ -20,7 +20,11 @@
 	                           out.nb_jour = rules.latest().nb_jour ;
                                    out.num_mois = rules.latest().num_mois ;
                                    out.nb_annee = rules.latest().nb_annee;
+								   out.text = rules.latest().text;
+
                        </tag>
+					   
+
      </rule>
 
 <!-- regle pour gerer la presence de l'ennee ou pas -->
@@ -69,6 +73,9 @@
                                 <tag> out.num_jour = rules.latest().num_jour ;
                                       out.nb_jour = rules.latest().nb_jour ;
                                       out.num_mois = rules.latest().num_mois ;
+									  out.text = rules.latest().text;
+									  
+									  
                                 </tag>
                 </item>
 	        <item>

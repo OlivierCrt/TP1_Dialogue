@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grammar root="Exit" version="1.0" xml:lang="fr"
+         xmlns="http://www.w3.org/2001/06/grammar">
+
+  <meta name="description" content="grammaire sortie"/>
+  <meta name="author" content="Isabelle Ferrane"/>
+  <meta name="copyright" content="M2 Pro Dialogue"/>
+
+  <rule id="Exit" scope="public">
+    <one-of>
+      <item> quitter </item>
+      <item> sortir </item>
+      <item> au revoir </item>
+      <item> fin </item>
+      <item> terminer </item>
+      <item> stop </item>
+    </one-of>
+  </rule>
+</grammar>
