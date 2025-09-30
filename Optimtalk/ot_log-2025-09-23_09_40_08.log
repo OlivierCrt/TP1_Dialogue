@@ -1,0 +1,123 @@
+Created from template: |append [ot_log-%y-%m-%d_%H_%M_%s.log] 
+Number of records: 100000
+Lifetime: unlimited
+Log format:
+date time severity {session id} <category> [source]
+label: message
+===================================================
+
+2025-Sep-23 09:40:09.007 ALW {N/A} <N/A> [OptimComponents Core]
+========== Log start ==========
+
+2025-Sep-23 09:40:09.007 INFO {N/A} <N/A> [OptimComponents Core]
+Created session with ID 'vxmlDialog_0'.
+
+2025-Sep-23 09:40:09.646 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Preparing document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'.
+
+2025-Sep-23 09:40:09.704 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Preparing of document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml' completed.
+  result = success
+
+2025-Sep-23 09:40:09.704 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'
+
+2025-Sep-23 09:40:09.711 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <form> with id 'agenda'; line 23; column 1.
+
+2025-Sep-23 09:40:09.712 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <block>; line 40; column 1.
+
+2025-Sep-23 09:40:09.718 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'num_abonne'; line 48; column 1.
+
+2025-Sep-23 09:40:09.753 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Waiting for user's input.
+
+2025-Sep-23 09:40:12.997 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+User's input collection completed.
+
+2025-Sep-23 09:40:13.010 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+The following input was collected:
+  utterance = uns
+  confidence = 1
+  mode = voice
+
+2025-Sep-23 09:40:13.010 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+An event 'nomatch' was added to the event queue
+
+2025-Sep-23 09:40:13.010 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Processing event 'nomatch'.
+  Event origin = document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'; line 48
+  Handler location = document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'; line 58, column 3
+
+2025-Sep-23 09:40:13.015 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'num_abonne'; line 48; column 1.
+
+2025-Sep-23 09:40:13.015 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Waiting for user's input.
+
+2025-Sep-23 09:40:14.739 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+User's input collection completed.
+
+2025-Sep-23 09:40:14.743 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+The following input was collected:
+  utterance = un
+  confidence = 1
+  mode = voice
+
+2025-Sep-23 09:40:14.744 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <filled>; line 61; column 3.
+
+2025-Sep-23 09:40:14.752 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'confirm'; line 77; column 3.
+
+2025-Sep-23 09:40:14.765 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Waiting for user's input.
+
+2025-Sep-23 09:40:16.918 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+User's input collection completed.
+
+2025-Sep-23 09:40:16.924 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+The following input was collected:
+  utterance = oui
+  confidence = 1
+  mode = voice
+
+2025-Sep-23 09:40:16.925 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <filled>; line 92; column 10.
+
+2025-Sep-23 09:40:16.931 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <block>; line 115; column 1.
+
+2025-Sep-23 09:40:16.936 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'date_resa'; line 122; column 1.
+
+2025-Sep-23 09:40:16.936 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+An event 'error.badfetch' was added to the event queue
+
+2025-Sep-23 09:40:16.936 ERR  {vxmlDialog_0} <System message> [VoiceXML interpreter]
+An unhandled error event 'error.badfetch' occurred (It will be processed by a default platform error handler). The following message was associated with the event: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 125; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date_v3.grxml' since an error occurred in call to Resource Loader. Resource Loader reports: Cannot open stream. since an error occurred in call to file stream. file stream reports: Cannot open file "C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date_v3.grxml".
+
+2025-Sep-23 09:40:16.938 WARN {vxmlDialog_0} <Alarm> [VoiceXML interpreter]
+optimtalk.interpretationError: An unhandled error event 'error.badfetch' occurred (It will be processed by a default platform error handler). The following message was associated with the event: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 125; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date_v3.grxml' since an error occurred in call to Resource Loader. Resource Loader reports: Cannot open stream. since an error occurred in call to file stream. file stream reports: Cannot open file "C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date_v3.grxml".
+
+2025-Sep-23 09:40:16.938 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Processing event 'error.badfetch'.
+  Event origin = document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'; line 125
+  Handler location = platform default handler
+
+2025-Sep-23 09:40:16.940 ERR  {vxmlDialog_0} <user's application> [VoiceXML interpreter]
+Unhandled error event 'error.badfetch' occurred. Associated message: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 125; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date_v3.grxml' since an error occurred in call to Resource Loader. Resource Loader reports: Cannot open stream. since an error occurred in call to file stream. file stream reports: Cannot open file "C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date_v3.grxml".
+
+2025-Sep-23 09:40:16.943 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpretation finished.
+  value returned by <exit> = 
+{
+}
+  value returned by <disconnect> = 
+undefined
+
+2025-Sep-23 09:40:17.066 INFO {N/A} <N/A> [OptimComponents Core]
+Deleted session with ID 'vxmlDialog_0'.
+

@@ -1,0 +1,14 @@
+Created from template: |append [ot_log-ERR-%y-%m-%d_%H_%M_%s.log] 
+Number of records: unlimited
+Lifetime: unlimited
+Log format:
+date time severity {session id} <category> [source]
+label: message
+===================================================
+
+2025-Sep-23 09:39:44.414 ERR  {vxmlDialog_0} <System message> [VoiceXML interpreter]
+An unhandled error event 'error.badfetch' occurred (It will be processed by a default platform error handler). The following message was associated with the event: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 125; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date.grxml' since an error occurred in call to Resource Loader. Resource Loader reports: Cannot open stream. since an error occurred in call to file stream. file stream reports: Cannot open file "C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date.grxml".
+
+2025-Sep-23 09:39:44.515 ERR  {vxmlDialog_0} <user's application> [VoiceXML interpreter]
+Unhandled error event 'error.badfetch' occurred. Associated message: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 125; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date.grxml' since an error occurred in call to Resource Loader. Resource Loader reports: Cannot open stream. since an error occurred in call to file stream. file stream reports: Cannot open file "C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_date.grxml".
+
