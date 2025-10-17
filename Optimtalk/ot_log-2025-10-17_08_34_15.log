@@ -1,0 +1,159 @@
+Created from template: |append [ot_log-%y-%m-%d_%H_%M_%s.log] 
+Number of records: 100000
+Lifetime: unlimited
+Log format:
+date time severity {session id} <category> [source]
+label: message
+===================================================
+
+2025-Oct-17 08:34:15.471 ALW {N/A} <N/A> [OptimComponents Core]
+========== Log start ==========
+
+2025-Oct-17 08:34:15.472 INFO {N/A} <N/A> [OptimComponents Core]
+Created session with ID 'vxmlDialog_0'.
+
+2025-Oct-17 08:34:16.113 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Preparing document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'.
+
+2025-Oct-17 08:34:16.128 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Preparing of document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml' completed.
+  result = success
+
+2025-Oct-17 08:34:16.128 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'
+
+2025-Oct-17 08:34:16.137 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <form> with id 'agenda'; line 31; column 1.
+
+2025-Oct-17 08:34:16.138 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <block>; line 54; column 1.
+
+2025-Oct-17 08:34:16.148 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'num_abonne'; line 62; column 1.
+
+2025-Oct-17 08:34:16.184 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Waiting for user's input.
+
+2025-Oct-17 08:34:19.490 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+User's input collection completed.
+
+2025-Oct-17 08:34:19.496 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+The following input was collected:
+  utterance = deux
+  confidence = 1
+  mode = voice
+
+2025-Oct-17 08:34:19.496 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <filled>; line 75; column 3.
+
+2025-Oct-17 08:34:19.503 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'confirm'; line 91; column 3.
+
+2025-Oct-17 08:34:19.514 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Waiting for user's input.
+
+2025-Oct-17 08:34:22.046 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+User's input collection completed.
+
+2025-Oct-17 08:34:22.049 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+The following input was collected:
+  utterance = oui
+  confidence = 1
+  mode = voice
+
+2025-Oct-17 08:34:22.049 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <filled>; line 106; column 10.
+
+2025-Oct-17 08:34:22.054 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <block>; line 129; column 1.
+
+2025-Oct-17 08:34:22.060 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'date_resa'; line 136; column 1.
+
+2025-Oct-17 08:34:22.106 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Waiting for user's input.
+
+2025-Oct-17 08:34:30.615 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+User's input collection completed.
+
+2025-Oct-17 08:34:30.647 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+The following input was collected:
+  utterance = un avril deux milles
+  confidence = 1
+  mode = voice
+
+2025-Oct-17 08:34:30.647 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+An event 'nomatch' was added to the event queue
+
+2025-Oct-17 08:34:30.647 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Processing event 'nomatch'.
+  Event origin = document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'; line 136
+  Handler location = document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'; line 142, column 4
+
+2025-Oct-17 08:34:30.654 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'date_resa'; line 136; column 1.
+
+2025-Oct-17 08:34:30.654 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Waiting for user's input.
+
+2025-Oct-17 08:34:34.573 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+User's input collection completed.
+
+2025-Oct-17 08:34:34.580 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+The following input was collected:
+  utterance = un avril
+  confidence = 1
+  mode = voice
+
+2025-Oct-17 08:34:34.580 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <filled>; line 143; column 4.
+
+2025-Oct-17 08:34:34.584 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'confirm_datez'; line 150; column 1.
+
+2025-Oct-17 08:34:34.587 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Waiting for user's input.
+
+2025-Oct-17 08:34:36.330 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+User's input collection completed.
+
+2025-Oct-17 08:34:36.335 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+The following input was collected:
+  utterance = oui
+  confidence = 1
+  mode = voice
+
+2025-Oct-17 08:34:36.336 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <filled>; line 165; column 10.
+
+2025-Oct-17 08:34:36.342 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpreting <field> with name 'horaire_resa'; line 184; column 3.
+
+2025-Oct-17 08:34:36.345 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+An event 'error.badfetch' was added to the event queue
+
+2025-Oct-17 08:34:36.346 ERR  {vxmlDialog_0} <System message> [VoiceXML interpreter]
+An unhandled error event 'error.badfetch' occurred (It will be processed by a default platform error handler). The following message was associated with the event: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 187; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_horaire.grxml' since an error occurred in call to SRGS grammar parser. SRGS grammar parser reports: Cannot initialize XML document since an error occurred in call to XML parser. XML parser reports: line 25, column 13; Expected end of tag 'grammar' opened at line 4, column 1.
+
+2025-Oct-17 08:34:36.347 WARN {vxmlDialog_0} <Alarm> [VoiceXML interpreter]
+optimtalk.interpretationError: An unhandled error event 'error.badfetch' occurred (It will be processed by a default platform error handler). The following message was associated with the event: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 187; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_horaire.grxml' since an error occurred in call to SRGS grammar parser. SRGS grammar parser reports: Cannot initialize XML document since an error occurred in call to XML parser. XML parser reports: line 25, column 13; Expected end of tag 'grammar' opened at line 4, column 1.
+
+2025-Oct-17 08:34:36.347 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Processing event 'error.badfetch'.
+  Event origin = document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml'; line 187
+  Handler location = platform default handler
+
+2025-Oct-17 08:34:36.350 ERR  {vxmlDialog_0} <user's application> [VoiceXML interpreter]
+Unhandled error event 'error.badfetch' occurred. Associated message: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 187; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_horaire.grxml' since an error occurred in call to SRGS grammar parser. SRGS grammar parser reports: Cannot initialize XML document since an error occurred in call to XML parser. XML parser reports: line 25, column 13; Expected end of tag 'grammar' opened at line 4, column 1.
+
+2025-Oct-17 08:34:36.354 INFO {vxmlDialog_0} <Interpretation tracking> [VoiceXML interpreter]
+Interpretation finished.
+  value returned by <exit> = 
+{
+}
+  value returned by <disconnect> = 
+undefined
+
+2025-Oct-17 08:34:36.493 INFO {N/A} <N/A> [OptimComponents Core]
+Deleted session with ID 'vxmlDialog_0'.
+

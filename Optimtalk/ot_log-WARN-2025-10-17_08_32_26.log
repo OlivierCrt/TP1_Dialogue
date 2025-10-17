@@ -1,0 +1,11 @@
+Created from template: |append [ot_log-WARN-%y-%m-%d_%H_%M_%s.log] 
+Number of records: unlimited
+Lifetime: unlimited
+Log format:
+date time severity {session id} <category> [source]
+label: message
+===================================================
+
+2025-Oct-17 08:32:27.596 WARN {vxmlDialog_0} <Alarm> [VoiceXML interpreter]
+optimtalk.interpretationError: The following error occurred during the interpretation: A VoiceXML event 'error.badfetch' was generated during preparing of a VoiceXML document. The following message was associated with the event: Cannot load document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml' since an error occurred in call to VoiceXML Document Processor. VoiceXML Document Processor reports: line 180, column 3; Invalid VoiceXML document structure, tag <field> cannot be a child of tag <field>.
+

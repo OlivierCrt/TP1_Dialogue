@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- fichier confirmer_Date_donner_Horaire.grxml -->
+
+<grammar version="1.0" root="Reponse" xml:lang="fr">
+
+<meta name="description" content="Confirmation implicite de date et demande horaire"/>
+<meta name="copyright" content="M2 Pro Dialogue"/>
+
+    <!-- règle principale -->
+    <rule id="Reponse" scope="public">
+        <one-of>
+            <!-- Cas 1 : Donner un horaire = validation implicite de la date -->
+            <item>
+                <ruleref uri="grammaire_horaire.grxml#Horaire"/>
+                <tag>
+                    out.type = "horaire";
+                    out.date_validee = true;
+                    out.heure = rules.Horaire.heure;
+                    out.minute = rules.Horaire.minute;
+                    out.total_minutes = rules.Horaire.total_minutes;
+                    out.horaire_text = rules.Horaire.text;
+                </tag>
+            </item>
+            
+            <!-- Cas 2 : Dire "non" = annulation de la date -->
+            <item>
+                <ruleref uri="#Negation"/>
+                <tag>
+                    out.type = "refus_simple";
+                    out.date_validee = false;
+                </tag>
+            </item>
+            
+            <!-- Cas 3 : Dire "non" + nouvelle date -->
+            <item>
+                <ruleref uri="#Negation"/>
+                <ruleref uri="grammaire_dates_v3.grxml#Date"/>
+                <tag>
+                    out.type = "refus_avec_correction";
+                    out.date_validee = false;
+                    out.nouvelle_date = true;
+                    out.date_text = rules.Date.text;
+                    out.jour = rules.Date.jour;
+                    out.mois = rules.Date.mois;
+                    out.annee = rules.Date.annee;
+                </tag>
+            </item>
+        </one-of>
+    </rule>
+
+    <!-- Règle de négation -->
+    <rule id="Negation">
+        <one-of>
+            <item> non </item>
+            <item> pas </item>
+            <item> ce n est pas ca </item>
+            <item> ce n est pas bon </item>
+        </one-of>
+    </rule>
+
+</grammar>

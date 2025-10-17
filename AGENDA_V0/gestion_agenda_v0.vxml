@@ -30,12 +30,6 @@
 
 <form id="agenda">
 
-
-
-
-
-
-
 <!-- initialisation des variables internes au formulaire -->
 <var name="reponse" />
 <var name="message_confirm" />
@@ -119,13 +113,6 @@
 
 </field>
 
-
-
-
-
-
-
-
 <block>
        <!-- Simulation autorisation d'acces -->
 	Veuillez patienter ... Nous nous connectons a la base abonne....
@@ -147,7 +134,7 @@
 
 
 
-<field name="confirm_datez">
+<field name="confirm_date">
          <prompt> Pouvez-vous me le confirmer ? </prompt>
          
          <!-- Appel a une grammaire externe -->
@@ -163,11 +150,67 @@
          <!-- NOK ==> On efface tout et on recommence --> 
 
          <filled>
-                 <if cond="confirm=='True'">
-                     <assign name="message_confirm" expr="'TRACE Numero confirme'" />
+                 <if cond="confirm_date=='True'">
+                     <assign name="message_confirm" expr="'TRACE Date confirmee'" />
                  <else/>
-                     <assign name="message_confirm" expr="'TRACE Numero non confirme'" />
-                     <clear namelist="num_abonne confirm" />
+                     <assign name="message_confirm" expr="'TRACE Date non confirmee'" />
+                     <clear namelist="date_resa confirm_date" />
+                 </if>
+                 <!-- Comportement si le mode TRACE est active --> 
+
+                 <if cond="mode_trace=='True'">
+                   TRACE Reponse <value expr="message_confirm" />
+                 </if>
+         </filled>
+</field>
+
+
+
+
+
+        
+
+
+  <field name="horaire_resa">
+   <prompt> A quelle heure souhaitez-vous faire la reservation ? </prompt>
+
+   <grammar src="grammaire_horaire.grxml" type="application/srgs+xml"/>
+   
+   <help> Dire une heure comme par exemple 14 heures 30, ou 9 heures moins le quart </help>
+   <noinput> Je n'ai pas entendu. Pouvez-vous preciser l'heure de votre reservation ? </noinput>
+   <nomatch> Je n'ai pas compris l'heure. Pouvez-vous repeter ? </nomatch>
+   
+    <filled>
+       Vous avez choisi <value expr="horaire_resa.text" />
+       <if cond="mode_trace=='True'">
+           TRACE Heure : <value expr="horaire_resa.heure" /> 
+           Minute : <value expr="horaire_resa.minute" />
+           Total minutes : <value expr="horaire_resa.total_minutes" />
+       </if>
+    </filled>
+  </field>
+
+
+  
+<field name="confirm_horaire">
+         <prompt> Pouvez-vous me le confirmer ? </prompt>
+         
+         <!-- Appel a une grammaire externe -->
+         <grammar src="grammaire_act_lang_confirmation_v2.grxml" type="application/srgs+xml" />
+         
+         <!-- Gestion des erreurs -->
+         <help> Repondez par oui ou non </help>
+         <noinput> Je n'ai pas entendu. Pouvez-vous repeter ? </noinput>
+         <nomatch> Je ne vous ai pas compris. Pouvez-vous repondre par oui ou par non </nomatch>
+         
+         <!-- Comportement du systeme apres confirmation/infirmation --> 
+
+         <filled>
+                 <if cond="confirm_horaire=='True'">
+                     <assign name="message_confirm" expr="'TRACE Horaire confirme'" />
+                 <else/>
+                     <assign name="message_confirm" expr="'TRACE Horaire non confirme'" />
+                     <clear namelist="horaire_resa confirm_horaire" />
                  </if>
                  <!-- Comportement si le mode TRACE est active --> 
 
@@ -177,6 +220,12 @@
          </filled>
 
 </field>
+
+
+
+
+
+
 
 
 

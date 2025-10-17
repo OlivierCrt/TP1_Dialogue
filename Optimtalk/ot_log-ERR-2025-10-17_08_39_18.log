@@ -1,0 +1,14 @@
+Created from template: |append [ot_log-ERR-%y-%m-%d_%H_%M_%s.log] 
+Number of records: unlimited
+Lifetime: unlimited
+Log format:
+date time severity {session id} <category> [source]
+label: message
+===================================================
+
+2025-Oct-17 08:39:35.026 ERR  {vxmlDialog_0} <System message> [VoiceXML interpreter]
+An unhandled error event 'error.badfetch' occurred (It will be processed by a default platform error handler). The following message was associated with the event: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 173; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_horaire.grxml' since an error occurred in call to SRGS grammar parser. SRGS grammar parser reports: Cannot initialize XML document since an error occurred in call to XML parser. XML parser reports: line 25, column 13; Expected end of tag 'grammar' opened at line 4, column 1.
+
+2025-Oct-17 08:39:35.031 ERR  {vxmlDialog_0} <user's application> [VoiceXML interpreter]
+Unhandled error event 'error.badfetch' occurred. Associated message: document 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/gestion_agenda_v0.vxml', line 173; Cannot load grammar 'file:/C:/Users/ocram/TP1_Dialogue/AGENDA_V0/grammaire_horaire.grxml' since an error occurred in call to SRGS grammar parser. SRGS grammar parser reports: Cannot initialize XML document since an error occurred in call to XML parser. XML parser reports: line 25, column 13; Expected end of tag 'grammar' opened at line 4, column 1.
+
